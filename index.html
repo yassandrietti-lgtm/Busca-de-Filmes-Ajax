@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca de Filmes em AJAX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+    <h1>Busca de Filmes</h1>
+
+    <!-- Formulário: permite buscar apertando Enter ou clicando no botão -->
+    <form id="form-busca">
+      <input type="text" id="campo-busca" placeholder="Digite o nome de um filme..." required>
+      <button type="submit">Buscar</button>
+    </form>
+
+    <!-- Área de mensagens: "Carregando...", erros, "nada encontrado" -->
+    <p id="mensagem"></p>
+
+    <!-- Área onde o JavaScript vai inserir os cartões dos filmes -->
+    <section id="resultados" class="grade"></section>
+  </main>
+
+  <!-- O script vai no final para o HTML já existir quando o JS rodar -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #141414;
+  color: #f1f1f1;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Formulário: campo e botão lado a lado */
+#form-busca {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#campo-busca {
+  flex: 1; /* o campo ocupa todo o espaço sobrando */
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #000000;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #000000; /* escurece ao passar o mouse */
+}
+
+/* Texto de status (carregando, erro...) */
+#mensagem {
+  text-align: center;
+  margin-bottom: 20px;
+  min-height: 24px;
+}
+
+/* Grade responsiva: cria quantas colunas couberem (mínimo 180px cada) */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* Cartão de cada filme */
+.cartao {
+  background: #222;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s; /* animação suave no hover */
+}
+
+.cartao:hover {
+  transform: translateY(-5px);
+}
+
+.cartao img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover; /* corta a imagem sem distorcer */
+  display: block;
+}
+
+.cartao .info {
+  padding: 10px;
+}
+
+.cartao h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.cartao p {
+  font-size: 13px;
+  color: #aaa;
+}
